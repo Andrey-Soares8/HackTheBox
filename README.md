@@ -52,6 +52,7 @@ Repositório com **writeups detalhados** de todas as máquinas resolvidas no **H
 | Shellshock_Attack | Network Forensics / CVE-2014-6271 | [📄 Ver writeup](Sherlocks/4.Shellshock_Attack.md) |
 | Learn_Sigma | Detection Engineering / Sigma | [📄 Ver writeup](Sherlocks/5.Learn_Sigma.md) |
 | Noxious     | LLMNR Poisoning / NTLMv2 crack | [📄 Ver writeup](Sherlocks/6.Noxious.md) |
+| Campfire-1  | Kerberoasting / AD | [📄 Ver writeup](Sherlocks/7.Campfire-1.md) |
 
 ## Metodologia Padrão
 
