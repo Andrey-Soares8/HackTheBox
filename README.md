@@ -53,6 +53,7 @@ Repositório com **writeups detalhados** de todas as máquinas resolvidas no **H
 | Learn_Sigma | Detection Engineering / Sigma | [📄 Ver writeup](Sherlocks/5.Learn_Sigma.md) |
 | Noxious     | LLMNR Poisoning / NTLMv2 crack | [📄 Ver writeup](Sherlocks/6.Noxious.md) |
 | Campfire-1  | Kerberoasting / AD | [📄 Ver writeup](Sherlocks/7.Campfire-1.md) |
+| Unit42      | Sysmon / Malware DFIR | [📄 Ver writeup](Sherlocks/8.Unit42.md) |
 
 ## Metodologia Padrão
 
