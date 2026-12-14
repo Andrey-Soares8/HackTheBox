@@ -1,8 +1,7 @@
 # HackTheBox Writeups
 
-![HTB](https://img.shields.io/badge/HackTheBox-Starting%20Point-blue?style=for-the-badge&logo=hackthebox)
-![Linux](https://img.shields.io/badge/Linux-Expertise-red?style=for-the-badge&logo=linux)
-![Windows](https://img.shields.io/badge/Windows-Pentesting-blue?style=for-the-badge&logo=windows)
+![HTB](https://img.shields.io/badge/HackTheBox-Machines%20%7C%20Starting%20Point%20%7C%20Sherlocks-9fef00?style=for-the-badge&logo=hackthebox&logoColor=white)
+![Writeups](https://img.shields.io/badge/writeups-28-blue?style=for-the-badge)
 
 Repositório com **writeups detalhados** de todas as máquinas resolvidas no **Hack The Box**.
 
@@ -12,36 +11,48 @@ Repositório com **writeups detalhados** de todas as máquinas resolvidas no **H
 
 ## Repositórios Complementares
 
-- **[Web Security Labs](https://github.com/Andrey-Soares8/web-security-labs)** — PortSwigger Academy + Web Vulnerabilities
+- **[Blue Team Labs](https://github.com/Andrey-Soares8/blue-team-labs)**: índice de DFIR e SOC (Sherlocks, CyberDefenders)
+- **[Web Security Labs](https://github.com/Andrey-Soares8/web-security-labs)**: PortSwigger Academy e vulnerabilidades web
 
 ---
 
 ## Máquinas Resolvidas
 
+### Machines
+| Máquina   | Dificuldade | SO      | Tema principal                                   | Writeup |
+|-----------|-------------|---------|--------------------------------------------------|--------|
+| Cap       | Easy        | Linux   | IDOR em PCAP / credencial FTP / Linux capabilities | [📄 Ver writeup](Machines/1.Cap.md) |
+| Reactor   | Easy        | Linux   | CVE em React Server Components / Node Inspector  | [📄 Ver writeup](Machines/2.Reactor.md) |
+| Silentium | Easy        | Linux   | Flowise / RCE via API                            | [📄 Ver writeup](Machines/3.Silentium.md) |
+| Nexus     | Easy        | Linux   | Vhost fuzzing / Git history leak / Krayin CRM    | [📄 Ver writeup](Machines/4.Nexus.md) |
+| Orion     | Easy        | Linux   | Craft CMS RCE (CVE-2025-32432) / telnetd bypass  | [📄 Ver writeup](Machines/5.Orion.md) |
+| Support   | Easy        | Windows | SMB anônimo / AD / RBCD até Domain Admin         | [📄 Ver writeup](Machines/6.Support.md) |
+| Fireflow  | Medium      | Linux   | JWT bypass / CVE / Kubernetes                    | [📄 Ver writeup](Machines/7.Fireflow.md) |
+
 ### Starting Point — Tier 0
 | Máquina     | Serviço              | Writeup |
 |-------------|----------------------|--------|
-| Meow        | HTTP                 | [📄 Ver writeup](Startint-point/Tier-0/1.Meow.md) |
-| Fawn        | LDAP                 | [📄 Ver writeup](Startint-point/Tier-0/2.Fawn.md) |
-| Dancing     | FTP                  | [📄 Ver writeup](Startint-point/Tier-0/3.Dancing.md) |
-| Redeemer    | Redis                | [📄 Ver writeup](Startint-point/Tier-0/4.Redeemer.md) |
+| Meow        | HTTP                 | [📄 Ver writeup](Starting-Point/Tier-0/1.Meow.md) |
+| Fawn        | LDAP                 | [📄 Ver writeup](Starting-Point/Tier-0/2.Fawn.md) |
+| Dancing     | FTP                  | [📄 Ver writeup](Starting-Point/Tier-0/3.Dancing.md) |
+| Redeemer    | Redis                | [📄 Ver writeup](Starting-Point/Tier-0/4.Redeemer.md) |
 
 ### Starting Point — Tier 1
 | Máquina      | Serviço                    | Writeup |
 |--------------|----------------------------|--------|
-| Appointment  | HTTP / SQLi                | [📄 Ver writeup](Startint-point/Tier-1/1.Appointment.md) |
-| Sequel       | MSSQL                      | [📄 Ver writeup](Startint-point/Tier-1/2.Sequel.md) |
-| Crocodile    | Web / File Upload          | [📄 Ver writeup](Startint-point/Tier-1/3.Crocodile.md) |
-| Responder    | LLMNR / NTLM               | [📄 Ver writeup](Startint-point/Tier-1/4.responder.md) |
-| Three        | HTTP / AWS S3              | [📄 Ver writeup](Startint-point/Tier-1/5.Three.md) |
+| Appointment  | HTTP / SQLi                | [📄 Ver writeup](Starting-Point/Tier-1/1.Appointment.md) |
+| Sequel       | MSSQL                      | [📄 Ver writeup](Starting-Point/Tier-1/2.Sequel.md) |
+| Crocodile    | Web / File Upload          | [📄 Ver writeup](Starting-Point/Tier-1/3.Crocodile.md) |
+| Responder    | LLMNR / NTLM               | [📄 Ver writeup](Starting-Point/Tier-1/4.responder.md) |
+| Three        | HTTP / AWS S3              | [📄 Ver writeup](Starting-Point/Tier-1/5.Three.md) |
 
 ### Starting Point — Tier 2
 | Máquina     | Serviço                       | Writeup |
 |-------------|-------------------------------|--------|
-| Vaccine     | PostgreSQL SQLi + sudo vi     | [📄 Ver writeup](Startint-point/Tier-2/1.Vaccine.md) |
-| Oopsie      | Web / File Upload             | [📄 Ver writeup](Startint-point/Tier-2/2.Oopsie.md) |
-| Archetype   | SMB / MSSQL (Windows)         | [📄 Ver writeup](Startint-point/Tier-2/3.Archetype.md) |
-| Unified     | ?                             | [📄 Ver writeup](Startint-point/Tier-2/4.unified.md) |
+| Vaccine     | PostgreSQL SQLi + sudo vi     | [📄 Ver writeup](Starting-Point/Tier-2/1.Vaccine.md) |
+| Oopsie      | Web / File Upload             | [📄 Ver writeup](Starting-Point/Tier-2/2.Oopsie.md) |
+| Archetype   | SMB / MSSQL (Windows)         | [📄 Ver writeup](Starting-Point/Tier-2/3.Archetype.md) |
+| Unified     | Log4Shell (UniFi)             | [📄 Ver writeup](Starting-Point/Tier-2/4.unified.md) |
 
 ### Sherlocks (DFIR / Blue Team)
 | Sherlock    | Tema                          | Writeup |
@@ -88,10 +99,9 @@ Todas as writeups seguem esta estrutura:
 
 ## Próximos Objetivos
 
-- Máquinas **Easy** e **Medium** fora do Starting Point
-- Aprofundar em Active Directory (BloodHound, Kerberoasting, etc.)
-- Windows Privilege Escalation
-- Criar writeups mais avançados com screenshots e comandos
+- Mais Sherlocks de DFIR (foco atual: SOC / Blue Team)
+- Mais máquinas Medium
+- Aprofundar Active Directory e Windows Privilege Escalation
 
 ---
 
