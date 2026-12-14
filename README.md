@@ -32,16 +32,16 @@ Repositório com **writeups detalhados** de todas as máquinas resolvidas no **H
 ### Starting Point — Tier 0
 | Máquina     | Serviço              | Writeup |
 |-------------|----------------------|--------|
-| Meow        | HTTP                 | [📄 Ver writeup](Starting-Point/Tier-0/1.Meow.md) |
-| Fawn        | LDAP                 | [📄 Ver writeup](Starting-Point/Tier-0/2.Fawn.md) |
-| Dancing     | FTP                  | [📄 Ver writeup](Starting-Point/Tier-0/3.Dancing.md) |
+| Meow        | Telnet               | [📄 Ver writeup](Starting-Point/Tier-0/1.Meow.md) |
+| Fawn        | FTP                  | [📄 Ver writeup](Starting-Point/Tier-0/2.Fawn.md) |
+| Dancing     | SMB                  | [📄 Ver writeup](Starting-Point/Tier-0/3.Dancing.md) |
 | Redeemer    | Redis                | [📄 Ver writeup](Starting-Point/Tier-0/4.Redeemer.md) |
 
 ### Starting Point — Tier 1
 | Máquina      | Serviço                    | Writeup |
 |--------------|----------------------------|--------|
 | Appointment  | HTTP / SQLi                | [📄 Ver writeup](Starting-Point/Tier-1/1.Appointment.md) |
-| Sequel       | MSSQL                      | [📄 Ver writeup](Starting-Point/Tier-1/2.Sequel.md) |
+| Sequel       | MariaDB / MySQL            | [📄 Ver writeup](Starting-Point/Tier-1/2.Sequel.md) |
 | Crocodile    | Web / File Upload          | [📄 Ver writeup](Starting-Point/Tier-1/3.Crocodile.md) |
 | Responder    | LLMNR / NTLM               | [📄 Ver writeup](Starting-Point/Tier-1/4.responder.md) |
 | Three        | HTTP / AWS S3              | [📄 Ver writeup](Starting-Point/Tier-1/5.Three.md) |
